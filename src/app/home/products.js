@@ -65,7 +65,7 @@ export default function VehicleCategoryFilter() {
         </div>
 
         {/* Category Buttons */}
-        <div className="flex justify-center gap-2 lg:gap-6  mb-12">
+        <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 lg:flex lg:justify-center lg:gap-6 mb-12">
           {loading ? (
             <p>loading...</p>
           ) : (
@@ -89,7 +89,7 @@ export default function VehicleCategoryFilter() {
                   <button
                     key={category.id}
                     onClick={() => setSelectedCategory(category.id)}
-                    className={`group relative flex flex-col items-center justify-center p-2 lg:p-8 rounded-2xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 text-black shadow:none lg:shadow-2xl ${
+                    className={`group relative flex flex-col items-center justify-center min-w-0 p-3 lg:p-8 rounded-2xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 text-black shadow:none lg:shadow-2xl ${
                       selectedCategory === category.id
                         ? "bg-[linear-gradient(135deg,#8BC248,#58B947)] text-white"
                         : "bg-gray-100"
@@ -102,10 +102,11 @@ export default function VehicleCategoryFilter() {
                       height={100}
                       sizes="100px"
                       loading="lazy"
-                      className="object-contain"
+                      className="object-contain w-16 h-16 sm:w-20 sm:h-20 lg:w-[100px] lg:h-[100px]"
                     />
 
-                    <span className="font-bold text-sm lg:text-lg mb-2">
+                    <span className="font-bold text-sm lg:text-lg mt-1 mb-1 lg:mb-2 text-center whitespace-nowrap">
+
                       {selected?.name}
                     </span>
                     <span className="text-sm hidden lg:block text-center opacity-80 leading-tight">

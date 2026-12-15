@@ -6,7 +6,8 @@ import {
   ArrowLeft,
 } from "lucide-react";
 
-import DealerForm from "@/components/dealer-form";
+// import DealerForm from "@/components/dealer-form";
+import EnquiryForms from "@/components/enquiry-forms";
 export const metadata = {
   title: " Start Your EV Dealership with MACK EV – Apply Now!",
   keywords: `electric vehicle dealership India, EV dealer near me, best EV dealership India, electric vehicles in India, electric vehicles cost India, e rickshaw dealership India, electric auto rickshaw dealer India, electric auto rickshaw market India, e‑rickshaw business opportunity India `,
@@ -44,6 +45,7 @@ export default function Component() {
           </div>
 
           <div className="grid lg:grid-cols-12 gap-6 lg:gap-0">
+            {/* POSTER - hidden
             <div className="relative lg:col-span-5  ">
               <div className="relative rounded-2xl overflow-hidden">
                 <Image
@@ -55,10 +57,14 @@ export default function Component() {
                 />
               </div>
             </div>
+            */}
 
-            <div className="form-section lg:col-span-7 shadow-2xl p-4">
+            <div className="form-section lg:col-span-12 p-4">
               <h2 className="mb-10">Apply For Dealership</h2>
+              <EnquiryForms embedded fullWidth />
+              {/* OLD DEALER FORM - replaced by EnquiryForms above
               <DealerForm></DealerForm>
+              */}
             </div>
           </div>
         </div>

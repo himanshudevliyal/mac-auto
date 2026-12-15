@@ -19,6 +19,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useData } from "./DataContext";
 import { cn } from "@/lib/utils";
 import { Card } from "./ui/card";
+import { EnquiryButton } from "./enquiry-forms";
 import {
   Dialog,
   DialogContent,
@@ -354,9 +355,7 @@ export default function Navbar() {
                 <Search className="h-5 w-5" />
               </motion.button>
               <div className="ml-auto flex gap-2">
-                <Link href="/contact" className="btn">
-                  Enquire Now
-                </Link>
+                <EnquiryButton className="btn">Enquire Now</EnquiryButton>
                 <Dialog>
                   <DialogTrigger asChild>
                     <div variant="outline" className="btn-outline">
@@ -551,13 +550,9 @@ export default function Navbar() {
                       <div className="mt-10 flex flex-col gap-4">
                         <div>
                           {" "}
-                          <Link
-                            href="/contact"
-                            className="btn"
-                            onClick={() => setIsMobileMenuOpen(false)}
-                          >
+                          <EnquiryButton className="btn">
                             Enquire Now
-                          </Link>
+                          </EnquiryButton>
                         </div>
 
                         <Dialog>
